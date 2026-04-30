@@ -8,3 +8,5 @@ output/
 data/
 .DS_Store
 **/.DS_Store
+backend/logs/
+frontend/logs/

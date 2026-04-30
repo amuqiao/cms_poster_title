@@ -1,0 +1,91 @@
+languages:
+  - code: ja
+    display_name: 日语
+    direction: ltr
+    is_cjk: true
+    enabled: true
+  - code: ko
+    display_name: 韩语
+    direction: ltr
+    is_cjk: true
+    enabled: true
+  - code: zh-TW
+    display_name: 繁体中文
+    direction: ltr
+    is_cjk: true
+    enabled: true
+  - code: ar
+    display_name: 阿拉伯语
+    direction: rtl
+    is_cjk: false
+    enabled: true
+  - code: th
+    display_name: 泰语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: ru
+    display_name: 俄语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: fr
+    display_name: 法语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: de
+    display_name: 德语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: es
+    display_name: 西班牙语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: pt
+    display_name: 葡萄牙语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: tr
+    display_name: 土耳其语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: vi
+    display_name: 越南语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: id
+    display_name: 印度尼西亚语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: pl
+    display_name: 波兰语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: ro
+    display_name: 罗马尼亚语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: cs
+    display_name: 捷克语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: it
+    display_name: 意大利语
+    direction: ltr
+    is_cjk: false
+    enabled: true
+  - code: bg
+    display_name: 保加利亚语
+    direction: ltr
+    is_cjk: false
+    enabled: false
