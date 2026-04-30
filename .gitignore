@@ -1,12 +1,34 @@
+# Secrets & environment
 .env
+.env.dev
+.env.local
+
+# Python
 .venv/
 __pycache__/
+.pycache/
 *.pyc
 *.pyo
 .pytest_cache/
+
+# Package manager cache
+.uv-cache/
+
+# Runtime data
 output/
 data/
-.DS_Store
-**/.DS_Store
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/outputs/*
+!storage/outputs/.gitkeep
+
+# Logs
 backend/logs/
 frontend/logs/
+
+# OS
+.DS_Store
+**/.DS_Store
+
+# IDE / tooling
+.claude/settings.local.json
